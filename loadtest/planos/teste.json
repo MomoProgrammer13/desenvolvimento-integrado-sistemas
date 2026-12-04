@@ -1,0 +1,56 @@
+{
+  "semente": 7,
+  "clientes": 3,
+  "sinais_por_cliente": 2,
+  "intervalo_medio_ms": 500,
+  "envios": [
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s01",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 6
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s01",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 174
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s02",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 316
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s02",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 374
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s01",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 403
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s02",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 1125
+    }
+  ]
+}

@@ -1,34 +1,52 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
+# Variáveis de ambiente e credenciais (nunca versionar segredos)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dados grandes do Moodle e caches binários
+data/
+*.bin
+*.csr
+
+# Saídas de benchmark, relatórios gerados localmente e logs
+results/
+*.log
+npm-debug.log*
+
+# Dependências e artefatos de build
+node_modules/
+server-go/bin/
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-
-# Test binary, built with `go test -c`
 *.test
-
-# Code coverage profiles and other test artifacts
 *.out
-coverage.html
-coverage.txt
-coverage.xml
 *.coverprofile
-profile.cov
+client-nuxt/.nuxt/
+client-nuxt/.output/
+client-nuxt/.nitro/
+client-nuxt/.cache/
+client-nuxt/dist/
+.data/
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# Configurações locais de IDE e agentes de IA
+.claude/
+.clinerules/
+.codex/
+.cursor/
+.github/copilot/
+.opencode/
+.vscode/
+.mcp.json
+opencode.json
 
-# Go workspace file
-go.work
-go.work.sum
-
-# env file
-.env
-
-# Editor/IDE
-# .idea/
-# .vscode/
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini

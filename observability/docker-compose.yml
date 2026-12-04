@@ -1,0 +1,24 @@
+services:
+  grafana-lgtm:
+    image: grafana/otel-lgtm:latest
+    container_name: cgnr-grafana-lgtm
+    ports:
+      - "3001:3000" # Grafana UI (porta 3001 para não colidir com o Nuxt na :3000)
+      - "4040:4040" # Grafana Pyroscope (Continuous Profiling — /ingest e ProfileQL)
+    environment:
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
+    restart: unless-stopped
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.120.0
+    container_name: cgnr-otel-collector
+    command: ["--config=/etc/otelcol-contrib/config.yaml"]
+    volumes:
+      - ./otel-collector-config.yaml:/etc/otelcol-contrib/config.yaml:ro
+    ports:
+      - "4317:4317" # OTLP gRPC
+      - "4318:4318" # OTLP HTTP
+    depends_on:
+      - grafana-lgtm
+    restart: unless-stopped

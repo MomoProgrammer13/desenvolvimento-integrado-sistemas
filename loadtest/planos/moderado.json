@@ -1,0 +1,368 @@
+{
+  "semente": 1,
+  "clientes": 3,
+  "sinais_por_cliente": 15,
+  "intervalo_medio_ms": 4000,
+  "envios": [
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s01",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 3946
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s01",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 6343
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s02",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 6989
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s01",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 7193
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s02",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 15314
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s03",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 15624
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s02",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 17761
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s04",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 19634
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s03",
+      "arquivo": "g-30x30-2.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 19980
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s04",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 20579
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s05",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 21104
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s05",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 23265
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s06",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 24612
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s03",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 26303
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s07",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 28182
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s08",
+      "arquivo": "A-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 32475
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s06",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 34658
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s07",
+      "arquivo": "g-30x30-2.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 34807
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s08",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 35450
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s09",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 37581
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s04",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 38197
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s09",
+      "arquivo": "A-60x60-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 38435
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s10",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 38675
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s10",
+      "arquivo": "A-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 39561
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s11",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 39768
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s12",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 39890
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s05",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 40164
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s11",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 40807
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s13",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 44076
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s14",
+      "arquivo": "g-30x30-2.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 44130
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s12",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": true,
+      "atraso_ms": 44243
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s06",
+      "arquivo": "g-30x30-2.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 44450
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s13",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 48136
+    },
+    {
+      "cliente": "cliente-3",
+      "sinal": "c3-s15",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 48245
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s07",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 51051
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s08",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 52496
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s14",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 53204
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s09",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 56748
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s10",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 57358
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s11",
+      "arquivo": "G-2.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 61574
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s12",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 62526
+    },
+    {
+      "cliente": "cliente-1",
+      "sinal": "c1-s15",
+      "arquivo": "A-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 65403
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s13",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": true,
+      "atraso_ms": 74843
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s14",
+      "arquivo": "g-30x30-1.csv",
+      "modelo": 2,
+      "ganho": false,
+      "atraso_ms": 74958
+    },
+    {
+      "cliente": "cliente-2",
+      "sinal": "c2-s15",
+      "arquivo": "G-1.csv",
+      "modelo": 1,
+      "ganho": false,
+      "atraso_ms": 82980
+    }
+  ]
+}
